@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart IoT Health Monitoring Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Smart IoT Health Monitoring System</h1>
+            <p>Real-time health data visualization</p>
+        </header>
+
+        <div class="charts-container">
+            <div class="chart-wrapper">
+                <h2>Heart Rate (BPM)</h2>
+                <canvas id="heartRateChart"></canvas>
+            </div>
+
+            <div class="chart-wrapper">
+                <h2>Temperature (°C)</h2>
+                <canvas id="temperatureChart"></canvas>
+            </div>
+
+            <div class="chart-wrapper">
+                <h2>SpO2 (%)</h2>
+                <canvas id="spo2Chart"></canvas>
+            </div>
+        </div>
+
+        <div class="status">
+            <p id="status">Connecting to server...</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+</body>
+</html>
